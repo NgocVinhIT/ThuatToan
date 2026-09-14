@@ -1,0 +1,21 @@
+KỸ NĂNG ĐỌC FILE KHI LẬP TRÌNH
+Kỹ năng đọc file là kỹ năng sử dụng các hàm để đọc các file và thao tác với nó
+Khi lập trình, giải bài thuật toán input có thể hàng trăm cái ví dụ
+"Input: 0 8 9 8 9
+        7 8 6 9 7
+        2 5 6 3 5
+        5 6 0 9 1
+Output: 0 8
+Nếu như chỉ nhập thủ công sẽ rất mất thời gian nên ta sẽ tạo hai file đuôi .INP (input) và .OUT (output) nếu ta không biết kỹ năng đọc việc nhập hai file này là không thể
+Ví dụ: Cho 2 tệp: AB.INP và AB.OUT
+ta viết code đọc là: (Python) open('AB.INP', 'r')
+tùy vào từng mục đích ta sẽ để mode khác nhau
+Đây là các mode trong Python khi đọc file
+r : đọc
+r+ : đọc và ghi
+w: tạo tệp mới để và ghi, nếu tệp tồn tại tạo mới
+w+: Tạo file mới để đọc và ghi, nếu tệp tồn tại tạo mới một tệp
+a : mở file mới để ghi thêm vào cuối file, nếu không có tệp đó tạo mới một file
+a+ : mở file mới để đọc và ghi thêm vào cuối file, nếu không có tệp đó tạo mới một file
+Tùy vào từng ngôn ngữ lập trình cách đọc khác nhau nhưng ở đây dùng Python vì ai cũng đọc được
+NÂNG CAO: Nếu bạn muốn an toàn hoặc đơn giản là thích sự bảo mật ta nên thêm lệnh close() hoặc with open as () f nhé
