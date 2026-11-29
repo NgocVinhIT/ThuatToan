@@ -7,7 +7,7 @@ Trong kho lưu trữ có:
 
 - File đuôi **`.md`** là **đề bài**
 - File đuôi **`.py`**, **`.java`**, **`.cpp`** là **bài giải**
-- File theo công thức **`goiy<Tên Bài>.md`** là **file gợi ý cách giải** cho bài đó
+- File theo công thức **`goiy<Tên Bài>.md`** là tệp gợi ý cách giải cho bài đó
 - File theo công thức là **kienthuc<tên>.md** là kiến thức khi học thuật toán
 - File theo công thức là **kynangcoban<tên>
 .text** là kỹ năng cần thiết khi học thuật toán
