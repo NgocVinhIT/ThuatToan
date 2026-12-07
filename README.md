@@ -1,15 +1,26 @@
 
-# HƯỚNG DẪN CÁCH SỬ DỤNG HIỆU QUẢ KHO LƯU TRỮ ThuatToan CỦA NgocVinhIT
+# 🚀 KHO LƯU TRỮ THUẬT TOÁN — NGOCVINHIT
+> *"Chinh phục thế giới lập trình và thuật toán cùng NgocVinhIT."*
 
-## Nội dung
+---
 
-Trong kho lưu trữ có:
+### 🌟 Giới thiệu tổng quan
+Chào mừng bạn đến với **Kho lưu trữ Thuật toán** của **NgocVinhIT**. Đây là không gian học tập được thiết kế dành riêng cho những ai muốn rèn luyện tư duy logic, nâng cao kỹ năng lập trình và tự tin giải quyết các bài toán từ cơ bản đến nâng cao.
 
-- File đuôi **`.md`** là **đề bài**
-- File đuôi **`.py`**, **`.java`**, **`.cpp`** là **bài giải**
-- File theo công thức **`goiy<Tên Bài>.md`** là tệp gợi ý cách giải cho bài đó
-- File theo công thức là **kienthuc<tên>.md** là kiến thức khi học thuật toán
-- File theo công thức là **kynangcoban<tên>
-.text** là kỹ năng cần thiết khi học thuật toán
+---
 
-> **Lưu ý:** Chỉ tham khảo cách giải, không được copy. Trong trường hợp quá khó mới copy.
+### 📂 Cấu trúc các tệp tin trong kho
+Để giúp bạn dễ dàng tìm kiếm và học tập hiệu quả, kho lưu trữ được phân loại rõ ràng qua các định dạng sau:
+
+| Định dạng tệp | Ý nghĩa & Nội dung |
+| :--- | :--- |
+| **`.md`** | **Đề bài:** Chứa nội dung chi tiết các bài toán. |
+| **`.py`, `.java`, `.cpp`** | **Bài giải mẫu:** Code giải bằng các ngôn ngữ phổ biến. |
+| **`goiy<Tên Bài>.md`** | **Gợi ý:** Hướng dẫn từng bước cách tư duy để giải quyết bài toán. |
+| **`kienthuc<tên>.md`** | **Kiến thức:** Tổng hợp lý thuyết trọng tâm khi học thuật toán. |
+| **`kynangcoban<tên>.text`** | **Kỹ năng:** Các kỹ năng lập trình cần thiết và mẹo hay. |
+
+---
+
+### 💡 Nguyên tắc học tập hiệu quả
+> **Lưu ý quan trọng:** Hãy luôn tự suy nghĩ, nháp và viết code bằng chính sức mình trước. Chỉ nên tham khảo phần gợi ý hoặc bài giải khi bạn đã thử sức hết mình nhưng gặp bế tắc nhé!
